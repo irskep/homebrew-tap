@@ -1,41 +1,41 @@
 class Autowt < Formula
   desc "Better git worktree experience"
   homepage "http://steveasleep.com/autowt/"
-  version "0.6.0-rc5"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/irskep/autowt/releases/download/v0.6.0-rc5/autowt-darwin-arm64"
-      sha256 "5d56c48bd84de466ad740617d381155b4fdfbbd24a3bb24f812b498d7e3d6a96"
+      url "https://github.com/irskep/autowt/releases/download/v0.6.1/autowt-darwin-arm64"
+      sha256 "28527dd0596298ecaed14247aae667889e1e82839b89cdf5ce6517994650d442"
 
       resource "awt" do
-        url "https://github.com/irskep/autowt/releases/download/v0.6.0-rc5/awt-darwin-arm64"
-        sha256 "4d6b7f9c7e1ac2706d880f8aa4cd61082e161c055ccdbe90438d06bffe441a4f"
+        url "https://github.com/irskep/autowt/releases/download/v0.6.1/awt-darwin-arm64"
+        sha256 "6952a6b92ff522459e9430e1e0dffc65867dc76394c6878d7b147b4431525413"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/irskep/autowt/releases/download/v0.6.0-rc5/autowt-linux-arm64"
-      sha256 "e34aa362f942ebf5079ba82f3faa7a1dd2a69df136ec2b0709c4a5452dbdfefa"
+      url "https://github.com/irskep/autowt/releases/download/v0.6.1/autowt-linux-arm64"
+      sha256 "04c91dce6f964afcab236dcbfb7d0fb1bf102eb81cc170b842fb57604c4eeb51"
 
       resource "awt" do
-        url "https://github.com/irskep/autowt/releases/download/v0.6.0-rc5/awt-linux-arm64"
-        sha256 "983f5d10930b3a5c7b9f55fffa194b886074e0ad10eee6acdc818fbbfbc98d9c"
+        url "https://github.com/irskep/autowt/releases/download/v0.6.1/awt-linux-arm64"
+        sha256 "65eb98d90734a577d343f7d2212f04b7bb5067e210de11358e4f3615bbf1ea46"
       end
     end
 
     on_intel do
-      url "https://github.com/irskep/autowt/releases/download/v0.6.0-rc5/autowt-linux-amd64"
-      sha256 "faa301235e8a177cb7b15060977760c90e26ece659bfb5980fc92b0aff986d3b"
+      url "https://github.com/irskep/autowt/releases/download/v0.6.1/autowt-linux-amd64"
+      sha256 "1e4d4c50c928c39cff68d2e36560b9538050992037f160ec58173531a61c8578"
 
       resource "awt" do
-        url "https://github.com/irskep/autowt/releases/download/v0.6.0-rc5/awt-linux-amd64"
-        sha256 "f6f0968e8f63abccfd82252816db977bf53c01da993eb478b84be47ca1650ee0"
+        url "https://github.com/irskep/autowt/releases/download/v0.6.1/awt-linux-amd64"
+        sha256 "5b987d367d58d11f84061983d3b36a22c6d9d345fd5c653e8f0070b8f777d938"
       end
     end
   end
