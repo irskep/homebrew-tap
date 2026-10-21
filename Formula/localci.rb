@@ -1,30 +1,30 @@
 class Localci < Formula
   desc "Local post-commit validation runner"
   homepage "https://steveasleep.com/localci/"
-  version "0.2.10"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/irskep/localci/releases/download/v0.2.10/localci_0.2.10_darwin_arm64.tar.gz"
-      sha256 "b43e0883485a60ae53e439fdc254dd21167fe9c5922910f92d7a6c79c2f2e674"
+      url "https://github.com/irskep/localci/releases/download/v0.3.0/localci_0.3.0_darwin_arm64.tar.gz"
+      sha256 "991a252788f782a7b7c75f0c9740a3412d4bfca02c0402590ba58861df88b0f2"
     end
 
     on_intel do
-      url "https://github.com/irskep/localci/releases/download/v0.2.10/localci_0.2.10_darwin_amd64.tar.gz"
-      sha256 "566067af107269f2422b8e37eeb850beb5fa1a8067f3cc732f30a03779567981"
+      url "https://github.com/irskep/localci/releases/download/v0.3.0/localci_0.3.0_darwin_amd64.tar.gz"
+      sha256 "4a29101e7bb50880ea6f64ccec5a19eda43aa391b0b0b7b829f4ac495ec79517"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/irskep/localci/releases/download/v0.2.10/localci_0.2.10_linux_arm64.tar.gz"
-      sha256 "f9594bafc7edb58d514ee2f06e794bec9c12e729984c4f3b3b97782621a33cf9"
+      url "https://github.com/irskep/localci/releases/download/v0.3.0/localci_0.3.0_linux_arm64.tar.gz"
+      sha256 "3e0a43e4811c7fa37cc76f93a5d7143a4edf504f655af64cbd69b37d4e816b0d"
     end
 
     on_intel do
-      url "https://github.com/irskep/localci/releases/download/v0.2.10/localci_0.2.10_linux_amd64.tar.gz"
-      sha256 "649dca2510cc9fa0b5e20abb03ea3525ea4d088a74c336374c9305718de79faf"
+      url "https://github.com/irskep/localci/releases/download/v0.3.0/localci_0.3.0_linux_amd64.tar.gz"
+      sha256 "899ad5c600d8b4dd609057949e9389f4a117d9ab94c6cf785b9dd19dce3d989d"
     end
   end
 
